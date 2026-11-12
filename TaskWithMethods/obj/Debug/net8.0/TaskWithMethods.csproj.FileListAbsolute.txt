@@ -1,0 +1,14 @@
+C:\Users\shargiyaag\Desktop\TaskWithMethods\TaskWithMethods\bin\Debug\net8.0\TaskWithMethods.exe
+C:\Users\shargiyaag\Desktop\TaskWithMethods\TaskWithMethods\bin\Debug\net8.0\TaskWithMethods.deps.json
+C:\Users\shargiyaag\Desktop\TaskWithMethods\TaskWithMethods\bin\Debug\net8.0\TaskWithMethods.runtimeconfig.json
+C:\Users\shargiyaag\Desktop\TaskWithMethods\TaskWithMethods\bin\Debug\net8.0\TaskWithMethods.dll
+C:\Users\shargiyaag\Desktop\TaskWithMethods\TaskWithMethods\bin\Debug\net8.0\TaskWithMethods.pdb
+C:\Users\shargiyaag\Desktop\TaskWithMethods\TaskWithMethods\obj\Debug\net8.0\TaskWithMethods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shargiyaag\Desktop\TaskWithMethods\TaskWithMethods\obj\Debug\net8.0\TaskWithMethods.AssemblyInfoInputs.cache
+C:\Users\shargiyaag\Desktop\TaskWithMethods\TaskWithMethods\obj\Debug\net8.0\TaskWithMethods.AssemblyInfo.cs
+C:\Users\shargiyaag\Desktop\TaskWithMethods\TaskWithMethods\obj\Debug\net8.0\TaskWithMethods.csproj.CoreCompileInputs.cache
+C:\Users\shargiyaag\Desktop\TaskWithMethods\TaskWithMethods\obj\Debug\net8.0\TaskWithMethods.dll
+C:\Users\shargiyaag\Desktop\TaskWithMethods\TaskWithMethods\obj\Debug\net8.0\refint\TaskWithMethods.dll
+C:\Users\shargiyaag\Desktop\TaskWithMethods\TaskWithMethods\obj\Debug\net8.0\TaskWithMethods.pdb
+C:\Users\shargiyaag\Desktop\TaskWithMethods\TaskWithMethods\obj\Debug\net8.0\TaskWithMethods.genruntimeconfig.cache
+C:\Users\shargiyaag\Desktop\TaskWithMethods\TaskWithMethods\obj\Debug\net8.0\ref\TaskWithMethods.dll
